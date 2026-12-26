@@ -1,6 +1,6 @@
 # 132 Today: the service manager's first page
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 002, 113, 119, 122, 130 · **Code:** `backend/today.py`, `frontend/src/TodayPage.tsx`, `frontend/src/pages.css`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 002, 113, 119, 122, 130 · **Code:** `backend/today.py`, `frontend/src/TodayPage.tsx`, `frontend/src/pages.css`
 
 ## Why
 

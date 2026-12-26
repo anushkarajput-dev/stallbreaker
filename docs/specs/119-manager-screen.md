@@ -1,6 +1,6 @@
 # 119 The service manager's screen
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 004, 005, 107, 108, 113, 116, 118 · **Changes:** 006 (layout of the manager's view) · **Code:** `frontend/src/App.tsx`, `frontend/src/Inbox.tsx`, `frontend/src/StallCard.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 004, 005, 107, 108, 113, 116, 118 · **Changes:** 006 (layout of the manager's view) · **Code:** `frontend/src/App.tsx`, `frontend/src/Inbox.tsx`, `frontend/src/StallCard.tsx`
 
 ## Why
 

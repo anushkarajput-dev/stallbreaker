@@ -1,6 +1,6 @@
 # 101 Results page
 
-**Status:** Not planned · **Owner:** danikadelacroix · **Depends on:** 001
+**Status:** Not planned · **Owner:** anushkarajput-dev · **Depends on:** 001
 
 Not planned (3 Dec 2026): the app is for the people who run a service day, the technician, the
 service manager and the parts counter. A page of benchmark results serves none of them. The

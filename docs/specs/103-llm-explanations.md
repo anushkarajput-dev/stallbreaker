@@ -1,6 +1,6 @@
 # 103 Why this plan, and what the customer is told
 
-**Status:** Built; the reason is fixed wording, and a real model drafts the customer messages · **Owner:** danikadelacroix · **Depends on:** 004, 005, 107, 119, 121 · **Code:** `backend/words.py`, `backend/llm.py`, `frontend/src/StallCard.tsx`
+**Status:** Built; the reason is fixed wording, and a real model drafts the customer messages · **Owner:** anushkarajput-dev · **Depends on:** 004, 005, 107, 119, 121 · **Code:** `backend/words.py`, `backend/llm.py`, `frontend/src/StallCard.tsx`
 
 ## Why
 

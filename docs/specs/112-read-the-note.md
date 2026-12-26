@@ -1,6 +1,6 @@
 # 112 Read the note
 
-**Status:** Built; `openai/gpt-oss-120b` beat the rules on the outside notes (121) · **Owner:** danikadelacroix · **Depends on:** 004, 005 · **Code:** `backend/intake.py`, `backend/llm.py`
+**Status:** Built; `openai/gpt-oss-120b` beat the rules on the outside notes (121) · **Owner:** anushkarajput-dev · **Depends on:** 004, 005 · **Code:** `backend/intake.py`, `backend/llm.py`
 
 ## Why
 

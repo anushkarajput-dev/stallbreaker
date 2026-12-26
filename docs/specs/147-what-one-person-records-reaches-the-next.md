@@ -1,6 +1,6 @@
 # 147 What one person records reaches the next, and the screens agree
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 118, 121, 125, 127, 132, 135, 141, 145 · **Code:** `backend/stalls.py`, `backend/claims.py`, `backend/roles.py`, `backend/today.py`, `backend/customers.py`, `backend/feed.py`, `backend/app.py`, `frontend/src/StallCard.tsx`, `frontend/src/Inbox.tsx`, `frontend/src/roles/PartsView.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 118, 121, 125, 127, 132, 135, 141, 145 · **Code:** `backend/stalls.py`, `backend/claims.py`, `backend/roles.py`, `backend/today.py`, `backend/customers.py`, `backend/feed.py`, `backend/app.py`, `frontend/src/StallCard.tsx`, `frontend/src/Inbox.tsx`, `frontend/src/roles/PartsView.tsx`
 
 ## Why
 

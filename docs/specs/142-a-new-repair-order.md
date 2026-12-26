@@ -1,6 +1,6 @@
 # 142 A new repair order, and when it can be ready
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 116, 138, 139, 141 · **Code:** `backend/new_order.py`, `backend/repo.py`, `backend/feed.py`, `frontend/src/NewOrder.tsx`, `frontend/src/App.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 116, 138, 139, 141 · **Code:** `backend/new_order.py`, `backend/repo.py`, `backend/feed.py`, `frontend/src/NewOrder.tsx`, `frontend/src/App.tsx`
 
 ## Why
 

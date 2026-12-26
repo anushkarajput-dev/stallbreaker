@@ -1,6 +1,6 @@
 # 134 A bell that tells each person what happened
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 122, 125, 130 · **Code:** `backend/feed.py`, `frontend/src/roles/Shell.tsx`, `frontend/src/LogPanel.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 122, 125, 130 · **Code:** `backend/feed.py`, `frontend/src/roles/Shell.tsx`, `frontend/src/LogPanel.tsx`
 
 ## Why
 

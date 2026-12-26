@@ -1,6 +1,6 @@
 # 138 Each person gets their own
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 116, 122, 124, 125, 130, 134 · **Code:** `backend/who.py`, `backend/app.py`, `backend/roles.py`, `frontend/src/api.ts`, `frontend/src/session.ts`, `frontend/src/roles/Shell.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 116, 122, 124, 125, 130, 134 · **Code:** `backend/who.py`, `backend/app.py`, `backend/roles.py`, `frontend/src/api.ts`, `frontend/src/session.ts`, `frontend/src/roles/Shell.tsx`
 
 ## Why
 

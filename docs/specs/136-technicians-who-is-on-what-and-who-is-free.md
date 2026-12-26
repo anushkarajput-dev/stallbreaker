@@ -1,6 +1,6 @@
 # 136 Technicians: who is on what, and who is free
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 002, 109, 129, 130 · **Code:** `backend/technicians.py`, `frontend/src/TechniciansPage.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 002, 109, 129, 130 · **Code:** `backend/technicians.py`, `frontend/src/TechniciansPage.tsx`
 
 ## Why
 

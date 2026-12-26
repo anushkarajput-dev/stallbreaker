@@ -1,6 +1,6 @@
 # 121 A model for the note reader at little or no cost
 
-**Status:** Built; two models scored on 2 Dec 2026, `openai/gpt-oss-120b` reads · **Owner:** danikadelacroix · **Depends on:** 112, 114 · **Code:** `backend/llm.py`, `backend/intake.py`, `experiments/intake_eval.py`
+**Status:** Built; two models scored on 2 Dec 2026, `openai/gpt-oss-120b` reads · **Owner:** anushkarajput-dev · **Depends on:** 112, 114 · **Code:** `backend/llm.py`, `backend/intake.py`, `experiments/intake_eval.py`
 
 ## Why
 

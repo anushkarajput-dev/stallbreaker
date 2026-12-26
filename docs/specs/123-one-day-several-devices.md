@@ -1,6 +1,6 @@
 # 123 One day on several devices, and storage read only when needed
 
-**Status:** Built; two real devices on the hosted copy still to try · **Owner:** danikadelacroix · **Depends on:** 116, 117, 122 · **Code:** `backend/days.py`, `backend/app.py`, `frontend/src/api.ts`, `frontend/src/roles/`
+**Status:** Built; two real devices on the hosted copy still to try · **Owner:** anushkarajput-dev · **Depends on:** 116, 117, 122 · **Code:** `backend/days.py`, `backend/app.py`, `frontend/src/api.ts`, `frontend/src/roles/`
 
 ## Why
 

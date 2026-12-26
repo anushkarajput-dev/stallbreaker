@@ -1,6 +1,6 @@
 # 127 The day reads true from start to end
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 103, 113, 116, 122, 125, 126 · **Code:** `backend/roles.py`, `backend/stalls.py`, `backend/notices.py`, `backend/words.py`, `frontend/src/roles/`, `frontend/src/OrderPanel.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 103, 113, 116, 122, 125, 126 · **Code:** `backend/roles.py`, `backend/stalls.py`, `backend/notices.py`, `backend/words.py`, `frontend/src/roles/`, `frontend/src/OrderPanel.tsx`
 
 ## Why
 

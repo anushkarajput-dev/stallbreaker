@@ -1,6 +1,6 @@
 # 109 Hold the bay, or roll the car out?
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 001, 004 · **Code:** `shopcore.py` (`hold_or_roll_out`), `backend/stalls.py`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 001, 004 · **Code:** `shopcore.py` (`hold_or_roll_out`), `backend/stalls.py`
 
 ## Why
 

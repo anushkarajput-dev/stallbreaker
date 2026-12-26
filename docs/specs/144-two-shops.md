@@ -1,6 +1,6 @@
 # 144 Two shops
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 117, 123, 129, 130, 138 · **Code:** `backend/shops.py`, `backend/seed.py`, `backend/days.py`, `backend/who.py`, `backend/app.py`, `frontend/src/SignIn.tsx`, `frontend/src/api.ts`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 117, 123, 129, 130, 138 · **Code:** `backend/shops.py`, `backend/seed.py`, `backend/days.py`, `backend/who.py`, `backend/app.py`, `frontend/src/SignIn.tsx`, `frontend/src/api.ts`
 
 ## Why
 

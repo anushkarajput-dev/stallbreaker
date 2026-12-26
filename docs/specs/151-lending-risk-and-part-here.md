@@ -1,6 +1,6 @@
 # 151 Lending risk over the restock day, and "your part is here"
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 004, 107, 125, 127, 133, 141, 146, 147 · **Code:** `backend/risk.py`, `backend/sourcing.py`, `backend/notices.py`, `backend/stalls.py`, `backend/roles.py`, `frontend/src/StallCard.tsx`, `frontend/src/Board.tsx`, `frontend/src/roles/`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 004, 107, 125, 127, 133, 141, 146, 147 · **Code:** `backend/risk.py`, `backend/sourcing.py`, `backend/notices.py`, `backend/stalls.py`, `backend/roles.py`, `frontend/src/StallCard.tsx`, `frontend/src/Board.tsx`, `frontend/src/roles/`
 
 ## Why
 

@@ -1,6 +1,6 @@
 # 148 Less on the page
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 119, 130, 132, 137, 145, 147 · **Code:** `frontend/src/StallCard.tsx`, `frontend/src/roles/Shell.tsx`, `frontend/src/roles/TechnicianView.tsx`, `frontend/src/DayStrip.tsx`, `frontend/src/Inbox.tsx`, `frontend/src/IntakePanel.tsx`, `frontend/src/TodayPage.tsx`, `backend/today.py`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 119, 130, 132, 137, 145, 147 · **Code:** `frontend/src/StallCard.tsx`, `frontend/src/roles/Shell.tsx`, `frontend/src/roles/TechnicianView.tsx`, `frontend/src/DayStrip.tsx`, `frontend/src/Inbox.tsx`, `frontend/src/IntakePanel.tsx`, `frontend/src/TodayPage.tsx`, `backend/today.py`
 
 ## Why
 

@@ -1,6 +1,6 @@
 # 140 A note or a photo for the service manager
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 116, 121, 125, 138 · **Code:** `backend/photos.py`, `backend/notices.py`, `backend/llm.py`, `frontend/src/Photos.tsx`, `frontend/src/IntakePanel.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 116, 121, 125, 138 · **Code:** `backend/photos.py`, `backend/notices.py`, `backend/llm.py`, `frontend/src/Photos.tsx`, `frontend/src/IntakePanel.tsx`
 
 ## Why
 

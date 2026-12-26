@@ -1,6 +1,6 @@
 # 133 Parts stock
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 002, 113, 130 · **Code:** `backend/stock.py`, `frontend/src/StockPage.tsx`, `frontend/src/pages.css`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 002, 113, 130 · **Code:** `backend/stock.py`, `frontend/src/StockPage.tsx`, `frontend/src/pages.css`
 
 ## Why
 

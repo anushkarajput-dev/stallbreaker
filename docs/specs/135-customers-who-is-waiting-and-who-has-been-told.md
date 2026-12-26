@@ -1,6 +1,6 @@
 # 135 Customers: who is waiting, and who has been told
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 103, 125, 129, 130 · **Code:** `backend/customers.py`, `frontend/src/CustomersPage.tsx`, `frontend/src/roles/Shell.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 103, 125, 129, 130 · **Code:** `backend/customers.py`, `frontend/src/CustomersPage.tsx`, `frontend/src/roles/Shell.tsx`
 
 ## Why
 

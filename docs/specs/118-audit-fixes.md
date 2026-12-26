@@ -1,6 +1,6 @@
 # 118 Fixes from the prototype audit
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 004, 005, 109, 113, 115, 116, 117 · **Code:** `backend/stalls.py`, `backend/repo.py`, `backend/policy.py`, `shopcore.py`, `frontend/src/`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 004, 005, 109, 113, 115, 116, 117 · **Code:** `backend/stalls.py`, `backend/repo.py`, `backend/policy.py`, `shopcore.py`, `frontend/src/`
 
 ## Why
 

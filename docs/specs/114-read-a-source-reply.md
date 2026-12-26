@@ -1,6 +1,6 @@
 # 114 Read a source's reply
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 112, 113 · **Changes:** 112 (new kinds of reading), 113 (out of scope: reading a reply) · **Code:** `backend/intake.py`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 112, 113 · **Changes:** 112 (new kinds of reading), 113 (out of scope: reading a reply) · **Code:** `backend/intake.py`
 
 ## Why
 

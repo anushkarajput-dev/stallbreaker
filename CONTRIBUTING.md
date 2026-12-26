@@ -6,7 +6,7 @@ Two people work on this repo. The rule that keeps us from breaking each other's 
 ## Set up once
 
 ```bash
-git clone https://github.com/danikadelacroix/stallbreaker.git && cd stallbreaker
+git clone https://github.com/anushkarajput-dev/stallbreaker.git && cd stallbreaker
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -r requirements-dev.txt
 cd frontend && npm install && cd ..

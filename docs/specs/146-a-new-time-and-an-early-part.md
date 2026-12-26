@@ -1,6 +1,6 @@
 # 146 A new time said in plain words, and a part that comes early
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 114, 121, 125, 127, 141 · **Code:** `backend/intake.py`, `backend/stalls.py`, `backend/roles.py`, `backend/app.py`, `frontend/src/Inbox.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 114, 121, 125, 127, 141 · **Code:** `backend/intake.py`, `backend/stalls.py`, `backend/roles.py`, `backend/app.py`, `frontend/src/Inbox.tsx`
 
 ## Why
 

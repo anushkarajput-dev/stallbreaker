@@ -1,6 +1,6 @@
 # 126 Reports and supplier replies that hold
 
-**Status:** Built · **Owner:** Anjali Rajput (rules and code), danikadelacroix (port) · **Depends on:** 005, 113, 117, 118, 123 · **Code:** `backend/stalls.py`, `backend/app.py`, `frontend/src/usePoll.ts`, `frontend/src/roles/`
+**Status:** Built · **Owner:** Anjali Rajput (rules and code), anushkarajput-dev (port) · **Depends on:** 005, 113, 117, 118, 123 · **Code:** `backend/stalls.py`, `backend/app.py`, `frontend/src/usePoll.ts`, `frontend/src/roles/`
 
 ## Why
 

@@ -1,6 +1,6 @@
 # 117 Each visitor's own demo day
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 002, 116 · **Code:** `backend/days.py`, `backend/app.py`, `frontend/src/api.ts`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 002, 116 · **Code:** `backend/days.py`, `backend/app.py`, `frontend/src/api.ts`
 
 ## Why
 

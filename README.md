@@ -4,7 +4,7 @@
 where the part comes from and re-plans the rest of the day in one optimisation. It acts on its
 own when nothing is traded off, asks a person when something is, and keeps the customer informed.
 
-[![checks](https://github.com/danikadelacroix/stallbreaker/actions/workflows/tests.yml/badge.svg)](https://github.com/danikadelacroix/stallbreaker/actions/workflows/tests.yml) ![tests](https://img.shields.io/badge/tests-357%20passing-2f8f5b) ![python](https://img.shields.io/badge/python-3.12-3776ab) ![react](https://img.shields.io/badge/react-19-149eca) ![solver](https://img.shields.io/badge/solver-OR--Tools%20CP--SAT-ff5a1f) [![license](https://img.shields.io/badge/license-MIT-615b50)](LICENSE)
+[![checks](https://github.com/anushkarajput-dev/stallbreaker/actions/workflows/tests.yml/badge.svg)](https://github.com/anushkarajput-dev/stallbreaker/actions/workflows/tests.yml) ![tests](https://img.shields.io/badge/tests-357%20passing-2f8f5b) ![python](https://img.shields.io/badge/python-3.12-3776ab) ![react](https://img.shields.io/badge/react-19-149eca) ![solver](https://img.shields.io/badge/solver-OR--Tools%20CP--SAT-ff5a1f) [![license](https://img.shields.io/badge/license-MIT-615b50)](LICENSE)
 
 **[Try the live demo](https://stallbreaker-eight.vercel.app)**: no account, about three minutes.
 [What to click](#try-it-in-three-minutes) is below.
@@ -156,7 +156,7 @@ The full list is in [limits](docs/limits.md).
 
 ## Who built it
 
-[Anushka Rajput](https://github.com/danikadelacroix) and
+[Anushka Rajput](https://github.com/anushkarajput-dev) and
 [Anjali Rajput](https://github.com/anjalirajputgithub), in about three weeks. StallBreaker began
 as an entry to Tekion's Tek Qubit hackathon in November 2026 (problem statement: Service Parts
 Shortage Resolver Agent). How we work is in [CONTRIBUTING.md](CONTRIBUTING.md): spec first,

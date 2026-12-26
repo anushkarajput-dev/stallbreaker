@@ -1,6 +1,6 @@
 # 141 The parts counter's day
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 113, 116, 125, 133, 138 · **Code:** `backend/stalls.py`, `backend/stock.py`, `backend/precheck.py`, `backend/notices.py`, `frontend/src/roles/PartsView.tsx`, `frontend/src/StockPage.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 113, 116, 125, 133, 138 · **Code:** `backend/stalls.py`, `backend/stock.py`, `backend/precheck.py`, `backend/notices.py`, `frontend/src/roles/PartsView.tsx`, `frontend/src/StockPage.tsx`
 
 ## Why
 

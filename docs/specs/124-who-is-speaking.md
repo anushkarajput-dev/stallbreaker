@@ -1,6 +1,6 @@
 # 124 The reader knows who is speaking
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 112, 116, 120, 121 · **Code:** `backend/intake.py`, `frontend/src/IntakePanel.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 112, 116, 120, 121 · **Code:** `backend/intake.py`, `frontend/src/IntakePanel.tsx`
 
 ## Why
 

@@ -1,6 +1,6 @@
 # 125 The people a plan changes are told
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 004, 005, 103, 116, 122 · **Code:** `backend/notices.py`, `backend/roles.py`, `frontend/src/roles/`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 004, 005, 103, 116, 122 · **Code:** `backend/notices.py`, `backend/roles.py`, `frontend/src/roles/`
 
 ## Why
 

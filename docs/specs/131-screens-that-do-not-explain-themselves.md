@@ -1,6 +1,6 @@
 # 131 Screens that do not explain themselves
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 103, 112, 116, 120, 121, 122, 125, 130 · **Code:** `frontend/src/IntakePanel.tsx`, `frontend/src/StallCard.tsx`, `frontend/src/Inbox.tsx`, `frontend/src/LogPanel.tsx`, `frontend/src/roles/Shell.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 103, 112, 116, 120, 121, 122, 125, 130 · **Code:** `frontend/src/IntakePanel.tsx`, `frontend/src/StallCard.tsx`, `frontend/src/Inbox.tsx`, `frontend/src/LogPanel.tsx`, `frontend/src/roles/Shell.tsx`
 
 ## Why
 

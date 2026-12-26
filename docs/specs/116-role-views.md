@@ -1,6 +1,6 @@
 # 116 Role views and voice
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 006, 112, 113, 114, 115 · **Code:** `frontend/src/roles/`, `frontend/src/App.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 006, 112, 113, 114, 115 · **Code:** `frontend/src/roles/`, `frontend/src/App.tsx`
 
 ## Why
 

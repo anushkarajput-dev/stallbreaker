@@ -1,6 +1,6 @@
 # 143 A note is data, never an instruction
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 112, 121, 124, 140 · **Code:** `backend/guard.py`, `backend/intake.py`, `backend/photos.py`, `frontend/src/IntakePanel.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 112, 121, 124, 140 · **Code:** `backend/guard.py`, `backend/intake.py`, `backend/photos.py`, `frontend/src/IntakePanel.tsx`
 
 ## Why
 

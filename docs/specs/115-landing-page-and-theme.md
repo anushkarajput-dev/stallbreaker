@@ -1,6 +1,6 @@
 # 115 Landing page, light and dark theme
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 006 · **Code:** `frontend/src/Landing.tsx`, `frontend/src/theme.tsx`, `frontend/src/index.css`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 006 · **Code:** `frontend/src/Landing.tsx`, `frontend/src/theme.tsx`, `frontend/src/index.css`
 
 ## Why
 

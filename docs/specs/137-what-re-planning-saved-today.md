@@ -1,6 +1,6 @@
 # 137 What re-planning saved today
 
-**Status:** Built · **Owner:** danikadelacroix · **Depends on:** 004, 113, 130, 132 · **Code:** `backend/impact.py`, `backend/stalls.py`, `frontend/src/Impact.tsx`, `frontend/src/LogPanel.tsx`
+**Status:** Built · **Owner:** anushkarajput-dev · **Depends on:** 004, 113, 130, 132 · **Code:** `backend/impact.py`, `backend/stalls.py`, `frontend/src/Impact.tsx`, `frontend/src/LogPanel.tsx`
 
 ## Why
 
